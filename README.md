@@ -45,12 +45,12 @@ Total: **859** lines of code across **10** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-22 | 0 | 1 | 1 | 0 | 0 | 3 |
-| last180d | 2026-06-24 | 0 | 3 | 1 | 0 | 0 | 4 |
-| 360d | 2025-12-26 | 0 | 15 | 2 | 0 | 1 | 18 |
-| last720d | 2024-12-31 | 0 | 16 | 2 | 0 | 1 | 42 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-23 | 0 | 1 | 1 | 0 | 0 | 3 |
+| last180d | 2026-06-25 | 0 | 3 | 1 | 0 | 0 | 4 |
+| 360d | 2025-12-27 | 0 | 15 | 2 | 0 | 1 | 18 |
+| last720d | 2025-01-01 | 0 | 16 | 2 | 0 | 1 | 42 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for roumon lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:27:01Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:22Z._
